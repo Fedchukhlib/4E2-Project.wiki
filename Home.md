@@ -1,12 +1,5 @@
 
-### 4E2 Project Hlib Fedchuk ###
+                                              4E2 Project Hlib Fedchuk
 
-DNS Test Sites
+[DNS Test Sites](DNS-TEST-SITES)
 
-[http://dnsviz.net/](http://dnsviz.net/)
-[http://dnsviz.net/](http://dnsviz.net/)
-[http://dnsviz.net/](http://dnsviz.net/)
-[http://dnsviz.net/](http://dnsviz.net/)
-[http://dnsviz.net/](http://dnsviz.net/)
-[http://dnsviz.net/](http://dnsviz.net/)
-[http://dnsviz.net/](http://dnsviz.net/)
