@@ -15,3 +15,13 @@
 [https://testmysite.withgoogle.com](https://testmysite.withgoogle.com) 
 
 [https://gtmetrix.com](https://gtmetrix.com)
+
+[https://privacyscore.org](https://privacyscore.org)
+
+[https://webbkoll.dataskydd.net](https://webbkoll.dataskydd.net)
+
+[https://www.ssllabs.com](https://www.ssllabs.com)
+
+[https://securityheaders.io](https://securityheaders.io)
+
+[https://www.htbridge.com](https://www.htbridge.com)
