@@ -22,12 +22,3 @@
 
 [https://observatory.mozilla.org](https://observatory.mozilla.org) -> from your list
 
-[https://privacyscore.org](https://privacyscore.org)
-
-[https://webbkoll.dataskydd.net](https://webbkoll.dataskydd.net)
-
-[https://www.ssllabs.com](https://www.ssllabs.com)
-
-[https://securityheaders.io](https://securityheaders.io)
-
-[https://www.htbridge.com](https://www.htbridge.com)
