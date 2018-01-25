@@ -6,7 +6,7 @@
 
 [https://www.zonemaster.fr](https://www.zonemaster.fr)
 
-[https://mxtoolbox.com](https://mxtoolbox.com) Domain Health
+[https://mxtoolbox.com](https://mxtoolbox.com) Domain Health   --- possibility of getting rid of it just because mxbox is used as a mail tester.
 
 [http://www.dnsstuff.com](http://www.dnsstuff.com)
 
