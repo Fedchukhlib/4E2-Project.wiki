@@ -8,7 +8,5 @@
 
 [https://www.wormly.com/test-smtp-server](https://www.wormly.com/test-smtp-server) SMTP
 
-[http://mail-server-test.online-domain-tools.com/](http://mail-server-test.online-domain-tools.com/) 
-
-[http://emailsecuritygrader.com](http://emailsecuritygrader.com)
+[http://emailsecuritygrader.com](http://emailsecuritygrader.com) Web and mail, a pretty good one. stay for sure.
 
