@@ -1,7 +1,5 @@
 [https://pingability.com](https://pingability.com) IP stuff
 
-[https://pingability.com](https://pingability.com) SMTP
-
 [https://mxtoolbox.com](https://mxtoolbox.com) SMTP 
 
 [http://www.dnsstuff.com/mstc](http://www.dnsstuff.com/mstc)
