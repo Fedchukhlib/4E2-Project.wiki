@@ -8,8 +8,6 @@
 
 [https://www.wormly.com/test-smtp-server](https://www.wormly.com/test-smtp-server) SMTP
 
-[https://www.wormly.com/test-pop3-mail-server](https://www.wormly.com/test-pop3-mail-server) SSL POP3
-
 [http://mail-server-test.online-domain-tools.com/](http://mail-server-test.online-domain-tools.com/) 
 
 [http://emailsecuritygrader.com](http://emailsecuritygrader.com)
