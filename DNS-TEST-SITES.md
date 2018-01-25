@@ -2,17 +2,11 @@
 
 [https://manytools.org/network/query-dns-records-online/go](https://manytools.org/network/query-dns-records-online/go)
 
-[https://www.whatsmydns.net](https://www.whatsmydns.net)
-
 [https://www.ultratools.com/domainHealthReport](https://www.ultratools.com/domainHealthReport)
-
-[https://ipleak.net](https://ipleak.net)
 
 [https://www.zonemaster.fr](https://www.zonemaster.fr)
 
 [https://mxtoolbox.com](https://mxtoolbox.com) Domain Health
-
-[https://mxtoolbox.com](https://mxtoolbox.com) DNS lookup
 
 [http://www.dnsstuff.com](http://www.dnsstuff.com)
 
