@@ -1,4 +1,4 @@
-Work done to date:
+### Work done to date:
 
 The project work started from beginning – mid November where I had my first meeting with my
 project supervisor. The goals of the project were explained to me and allowed me to understand
@@ -17,9 +17,9 @@ information regarding results.
 If automation was needed to use, the number of testers would then need to be reduced, because
 the data amount that each one would provide is very high and it would be hard to work with it. Thus
 another look at each tester was required and duplicates and information limiting ones for
-DNS/TLS/Web were removed, thus a list of testers was updated.
+DNS/TLS/Web were removed, thus a list of testers was update
 
-Project Plan:
+### Project Plan:
 
 Week 3:
 Looking into scripts that are required to be used to obtain the results.
