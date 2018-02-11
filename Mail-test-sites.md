@@ -1,6 +1,6 @@
 |Tester name|JSON export available from tester|
 |-----------|---------------------------------|
-|[https://pingability.com](https://pingability.com) IP stuff|--------|
+|[https://pingability.com](https://pingability.com) IP stuff|Report of results in email|
 |[https://mxtoolbox.com](https://mxtoolbox.com) SMTP |-----|
 |[http://www.dnsstuff.com/mstc](http://www.dnsstuff.com/mstc)|-----|
 |[https://www.ultratools.com](https://www.ultratools.com)|------|
